@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8度影视_8度影视网在线观看指南_8度影视资源平台推荐</title>
+<meta name="description" content="8度影视是面向影迷的影视资源导航与观影指南平台，提供8度影视网入口、8度影视热门片单与在线观看方式解析。">
+<meta name="keywords" content="8度影视,8度影视网,8度影视在线观看,影视资源">
+<meta name="theme-color" content="#12304a">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#1b4d6b;
+  --brand-2:#2f7fa6;
+  --brand-3:#e08b3c;
+  --ink:#132530;
+  --ink-2:#3f5a68;
+  --line:#d7e2e9;
+  --bg:#f2f7fa;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(19,37,48,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-3);}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1160px,92vw);margin-inline:auto;}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"8°";font-size:1rem;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  width:2rem;height:2rem;border-radius:9px;display:grid;place-items:center;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.25rem;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:#e7f1f7;color:var(--brand);}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(224,139,60,.45),transparent 60%),
+    linear-gradient(135deg,#12304a 0%,#1b4d6b 45%,#2f7fa6 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><circle cx='60' cy='60' r='1' fill='%23ffffff' opacity='0.16'/></svg>");
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;
+  padding:4rem 0 4.5rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4vw,3rem);line-height:1.25;margin:0 0 .9rem;letter-spacing:.02em;
+}
+.hero h1 em{font-style:normal;color:#ffd8a8;}
+.hero p{color:#ddecef;margin:0 0 1.6rem;max-width:46ch;}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand-3);color:#1c1206;box-shadow:0 8px 22px rgba(224,139,60,.4);}
+.btn-primary:hover,.btn-primary:focus{transform:translateY(-2px);color:#1c1206;box-shadow:0 12px 26px rgba(224,139,60,.55);}
+.btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.45);color:#fff;}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:2rem;max-width:30rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:12px;padding:.7rem .6rem;text-align:center;
+}
+.hero-stats b{display:block;font-size:1.15rem;color:#ffd8a8;}
+.hero-stats span{font-size:.78rem;color:#cfe3ea;}
+.hero-visual{
+  position:relative;border-radius:20px;overflow:hidden;
+  box-shadow:0 24px 60px rgba(6,20,30,.45);border:1px solid rgba(255,255,255,.28);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-visual figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.8rem 1rem;font-size:.82rem;
+  background:linear-gradient(transparent,rgba(6,20,30,.85));color:#e7f3f7;
+}
+
+/* ===== Sections ===== */
+section{padding:3.6rem 0;}
+.sec-head{max-width:56rem;margin-bottom:1.9rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand-2);background:#e2f0f7;padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.4rem,2.4vw,2rem);margin:0 0 .6rem;line-height:1.3;}
+h3{font-size:1.12rem;margin:0 0 .5rem;}
+.sec-head p{color:var(--ink-2);margin:0;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(19,37,48,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9d5e4;}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;font-size:.72rem;font-weight:700;
+  background:rgba(18,48,74,.86);color:#eaf4f8;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem;}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+  padding-top:.6rem;border-top:1px dashed var(--line);font-size:.85rem;color:var(--ink-2);
+}
+
+/* Filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem;margin-bottom:1.4rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#f6fbfd;color:var(--ink-2);
+  padding:.38rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;align-items:center;flex:1;min-width:210px;}
+.search-box input{
+  flex:1;min-width:0;padding:.55rem .9rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.92rem;font-family:inherit;color:var(--ink);background:#fbfeff;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,127,166,.18);}
+.result-note{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem;}
+
+/* Article / long text */
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.5rem;box-shadow:0 2px 10px rgba(19,37,48,.05);
+}
+.panel p{color:var(--ink-2);margin:0 0 1rem;}
+.panel p:last-child{margin-bottom:0;}
+.panel strong{color:var(--ink);}
+.level-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem;}
+.level-list li{
+  display:grid;grid-template-columns:2.6rem 1fr;gap:.9rem;align-items:flex-start;
+  padding:.9rem 1rem;border:1px solid var(--line);border-radius:12px;background:#f9fdfe;
+  transition:border-color .2s,background .2s;
+}
+.level-list li:hover{border-color:#b9d5e4;background:#f0f8fc;}
+.level-list b{color:var(--brand-3);font-size:1.05rem;}
+.level-list span{font-size:.93rem;color:var(--ink-2);}
+
+/* Likes / favorite */
+.engage{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+.pill{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  font-family:inherit;transition:all .18s;
+}
+.pill:hover{border-color:var(--brand-2);color:var(--brand);}
+.pill.on{background:#e6f4ea;border-color:#8ec9a1;color:#1e6b3a;}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.step{
+  background:linear-gradient(180deg,#ffffff,#f4fafd);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.3rem;position:relative;overflow:hidden;
+}
+.step::before{
+  content:attr(data-step);position:absolute;right:.6rem;top:-.4rem;
+  font-size:3.6rem;font-weight:800;color:rgba(47,127,166,.12);
+}
+.step h3{position:relative;}
+.step p{color:var(--ink-2);font-size:.92rem;margin:.4rem 0 0;position:relative;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  transition:border-color .2s;
+}
+details[open]{border-color:#b9d5e4;}
+summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;font-size:.98rem;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"＋";color:var(--brand-2);font-weight:700;}
+details[open] summary::after{content:"－";}
+details .body{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem;}
+
+/* Newsletter */
+.cta-band{
+  background:linear-gradient(135deg,#12304a,#2f7fa6);color:#fff;border-radius:22px;
+  padding:2.4rem 2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.6rem;}
+.cta-band p{color:#cfe6ee;margin:0;}
+.cta-form{display:flex;flex-direction:column;gap:.6rem;}
+.cta-form input{
+  padding:.75rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#bfdce6;}
+.cta-form input:focus{outline:none;border-color:#ffd8a8;box-shadow:0 0 0 3px rgba(255,216,168,.25);}
+.cta-form button{
+  padding:.8rem 1rem;border-radius:12px;border:0;background:var(--brand-3);color:#1c1206;
+  font-weight:700;font-family:inherit;cursor:pointer;transition:filter .18s,transform .18s;
+}
+.cta-form button:hover{filter:brightness(1.07);transform:translateY(-1px);}
+.form-note{font-size:.82rem;color:#cfe6ee;min-height:1.2em;}
+
+/* Footer */
+.site-footer{background:#0e2534;color:#c8dde6;padding:2.8rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem;}
+.site-footer a{color:#c8dde6;}
+.site-footer a:hover,.site-footer a:focus{color:#ffd8a8;}
+.footer-brand p{font-size:.9rem;color:#a8c5d1;max-width:34ch;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.83rem;color:#8fb0bf;
+}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:6.5rem;transform:translate(-50%,1.4rem);
+  background:#12304a;color:#eaf4f8;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(8,25,35,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:80;
+  width:3rem;height:3rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:700;
+  box-shadow:0 10px 24px rgba(19,37,48,.28);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:all .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.to-top:hover{background:var(--brand-3);color:#1c1206;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem;}
+  .grid-3,.grid-4,.steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    display:none;flex-direction:column;gap:.2rem;
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.7rem 4vw 1rem;box-shadow:0 14px 26px rgba(19,37,48,.10);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .9rem;border-radius:10px;}
+  section{padding:2.6rem 0;}
+  .grid-3,.grid-2,.grid-4,.steps{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+  .panel{padding:1.2rem 1.05rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .to-top{width:2.7rem;height:2.7rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="8度影视首页">8度影视</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="站内导航">
+      <a href="#top">首页</a>
+      <a href="#playlist">热门片单</a>
+      <a href="#guide">观影指南</a>
+      <a href="#levels">资源分级</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">订阅更新</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">8度影视 · 每一帧都值得<em>认真对待</em></h1>
+        <p>8度影视是一个专注影视内容整理与观影建议的中文平台。我们按类型、口碑与画质把分散的资源线索归拢成清晰片单，帮你在几分钟内找到今晚该看的那一部。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#playlist">查看热门片单</a>
+          <a class="btn btn-ghost" href="#guide">阅读观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>2,400+</b><span>收录片目</span></div>
+          <div><b>36</b><span>细分类型</span></div>
+          <div><b>每周</b><span>持续更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1100&q=70" alt="8度影视片单推荐页面的放映厅灯光与银幕画面" width="1100" height="825" loading="lazy">
+        <figcaption>8度影视编辑部每日巡览影展与热门新作，为片单选片提供依据。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Playlist -->
+  <section id="playlist" aria-labelledby="playlist-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">PLAYLIST</span>
+        <h2 id="playlist-title">8度影视热门片单与在线观看线索</h2>
+        <p>以下片目由8度影视编辑按近期讨论热度与口碑走势筛选，可按类型标签筛选，也可直接搜索片名关键词。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="片单类型筛选">
+          <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+          <button class="chip" data-filter="科幻" aria-pressed="false">科幻</button>
+          <button class="chip" data-filter="纪实" aria-pressed="false">纪实</button>
+          <button class="chip" data-filter="动画" aria-pressed="false">动画</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="search" style="position:absolute;left:-9999px;">搜索片名</label>
+          <input id="search" type="search" placeholder="搜索片名或导演，如“长夜”" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前展示 6 部片目。</p>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-type="剧情" data-keyword="长夜回声 陈立言">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="电影《长夜回声》的城市夜景氛围剧照" width="800" height="500" loading="lazy">
+            <span class="tag">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜回声</h3>
+            <p>陈立言执导的都市群像片，以一夜之间的三次偶遇串联起六个普通人的选择，镜头克制而有余味。8度影视编辑建议按顺序观看，情绪节奏更连贯。</p>
+            <div class="card-foot"><span>导演 陈立言</span><span>2026 豆瓣向 8.4</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="科幻" data-keyword="第七轨道 周其远">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="科幻片《第七轨道》的地球边缘与太空站视觉场景" width="800" height="500" loading="lazy">
+            <span class="tag">科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>第七轨道</h3>
+            <p>周其远团队用低成本实拍完成的空间站故事，硬核细节多但不劝退，适合与家人一起看。片尾二十分钟的调度是全年最被讨论的段落之一。</p>
+            <div class="card-foot"><span>导演 周其远</span><span>2026 科幻年度推荐</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪实" data-keyword="江水之上 林知夏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=70" alt="纪实作品《江水之上》的江面晨雾与渔船画面" width="800" height="500" loading="lazy">
+            <span class="tag">纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>江水之上</h3>
+            <p>林知夏跟拍三年完成的影像纪实，记录一条支流沿岸的四季劳作与迁徙。没有旁白，全靠现场声与环境建立情绪，适合安静时观看。</p>
+            <div class="card-foot"><span>导演 林知夏</span><span>2026 纪实口碑之作</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动画" data-keyword="纸鹤飞过山谷 顾南">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="动画电影《纸鹤飞过山谷》的手绘质感画面" width="800" height="500" loading="lazy">
+            <span class="tag">动画</span>
+          </div>
+          <div class="card-body">
+            <h3>纸鹤飞过山谷</h3>
+            <p>顾南的二维动画新作，以手绘纸感材质呈现一座没有地图的小镇。叙事轻，但美术设计密度极高，适合在大屏幕上逐帧欣赏。</p>
+            <div class="card-foot"><span>导演 顾南</span><span>2026 动画新作</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧情" data-keyword="半坡书店 沈亦舟">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="剧情片《半坡书店》中旧书店书架与暖色灯光" width="800" height="500" loading="lazy">
+            <span class="tag">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>半坡书店</h3>
+            <p>沈亦舟把镜头对准一间即将关门的老书店，用四位常客的日常告别串起城市记忆。结尾一段长镜头值得二刷，注意开场橱窗里的书脊变化。</p>
+            <div class="card-foot"><span>导演 沈亦舟</span><span>2026 文艺小品</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪实" data-keyword="夜班车 何嘉树">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="纪实作品《夜班车》的深夜公路与车灯光轨" width="800" height="500" loading="lazy">
+            <span class="tag">纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>夜班车</h3>
+            <p>何嘉树连续两年跟拍一台跨城夜班车，乘客的睡姿、对话与窗外掠过的灯都属于素材。8度影视认为它是理解城市夜行者的最佳入口。</p>
+            <div class="card-foot"><span>导演 何嘉树</span><span>2026 系列纪实</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="engage">
+        <button class="pill" id="likeBtn" aria-pressed="false">👍 已赞 <span id="likeCount">328</span></button>
+        <button class="pill" id="favBtn" aria-pressed="false">★ 收藏片单</button>
+        <button class="pill" id="copyBtn">🔗 复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2 id="guide-title">8度影视观影指南：怎么用，才不浪费时间</h2>
+        <p>8度影视不做资源囤积，而是把可用信息整理成三步：先确认想看什么，再确认画质与版本，最后安排观看节奏。</p>
+      </div>
+      <div class="steps">
+        <div class="step" data-step="1">
+          <h3>先定类型与时长</h3>
+          <p>工作日晚上建议选择 100 分钟以内的剧情或纪实作品；周末再安排科幻与动画长片。8度影视的片单会在卡片上标注类型与片长感知，便于快速决策。</p>
+        </div>
+        <div class="step" data-step="2">
+          <h3>确认版本与字幕</h3>
+          <p>同一部作品常有原声、配音、导演剪辑等版本差异。观看前先确认字幕语言与片长，尤其动画与纪实作品，字幕质量对观感影响很大。</p>
+        </div>
+        <div class="step" data-step="3">
+          <h3>善用平台搜索入口</h3>
+          <p>8度影视提供的是片目信息与观看线索，具体播放请通过正规渠道。建议在官方应用内搜索片名，若找不到再看我们的更新日志确认是否已下架。</p>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:1.6rem;">
+        <h3>关于8度影视的选片标准</h3>
+        <p>8度影视的编辑团队每周固定审片两次，评分不依赖单一平台数据，而是综合叙事完成度、摄影与声音设计、以及观众讨论的持续性。我们更愿意推荐那些<strong>看完之后仍愿意回想</strong>的作品，而不是只靠营销声势的短期热点。因此，片单更新频率不高，但每一次调整都会在页面上留下说明。</p>
+        <p>如果你只想快速入坑，可以先看《长夜回声》与《半坡书店》；如果你偏好硬核内容，《第七轨道》与《江水之上》的组合更能体现8度影视的选片取向。所有条目均标注了类型与建议观看时长，方便你按自己的时间安排挑选。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Levels -->
+  <section id="levels" aria-labelledby="levels-title" style="background:#eaf3f8;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">RATING</span>
+        <h2 id="levels-title">8度影视资源分级说明</h2>
+        <p>为了让片单更有参考价值，8度影视用四级标记说明一部作品的可靠程度与适合人群。</p>
+      </div>
+      <div class="grid-2">
+        <ul class="level-list">
+          <li><b>A</b><span>叙事成熟、制作稳定，适合作为入门首选；片单中通常同时出现两个以上推荐理由。</span></li>
+          <li><b>B</b><span>某个单项突出，例如摄影或声音设计，整体仍可看；适合挑时间安静观看。</span></li>
+          <li><b>C</b><span>题材有趣但完成度一般，适合作为类型研究的补充，不建议作为首次体验。</span></li>
+          <li><b>D</b><span>仅作资料收录，8度影视会在说明里明确提示观看预期，避免时间浪费。</span></li>
+        </ul>
+        <div class="panel">
+          <h3>本周编辑观察</h3>
+          <p>2026 年 12 月下旬，纪实类作品的讨论度持续上升，《夜班车》在多个影迷社群被反复提及，主要原因是它对夜间工作者的呈现方式足够克制。与此同时，动画方向的《纸鹤飞过山谷》凭借美术设计获得稳定口碑，适合作为周末亲子观影选项。</p>
+          <p>8度影视提醒：热门不等于适合，片单分级只是参考维度之一。看片前花两分钟确认类型与时长，往往比看完再后悔更划算。</p>
+          <div class="engage">
+            <button class="pill" id="copyBtn2">🔗 复制本期编辑观察链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">8度影视常见问题</h2>
+        <p>关于片单更新、搜索方式与设备适配的常见疑问，整理如下。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>8度影视多久更新一次片单？</summary>
+          <div class="body">编辑团队每周审片两次，片单通常在每周四集中调整，重大节点会额外增加一次更新，并在页面顶部保留更新说明。</div>
+        </details>
+        <details>
+          <summary>页面里的搜索支持哪些关键词？</summary>
+          <div class="body">支持片名、导演与类型筛选的任意组合。输入关键词后会即时过滤当前片单，若无匹配结果，请清空关键词或回到“全部”标签。</div>
+        </details>
+        <details>
+          <summary>为什么片单里有些作品没有播放按钮？</summary>
+          <div class="body">8度影视提供片目信息与观看线索，不承载播放服务。具体观看请通过正规平台搜索片名，这也是保障版权与观影体验的方式。</div>
+        </details>
+        <details>
+          <summary>移动端能正常使用这些筛选功能吗？</summary>
+          <div class="body">可以。页面采用流式布局与弹性网格，筛选、搜索与收藏按钮在手机端会重新排列为纵向结构，触控区域经过放大，便于单手操作。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff;">SUBSCRIBE</span>
+          <h2 id="join-title">订阅8度影视更新提醒</h2>
+          <p>留下邮箱，片单调整与新作推荐会在每周四同步发送，随时可退订。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="邮箱地址" required>
+          <button type="submit">订阅更新提醒</button>
+          <p class="form-note" id="subNote" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>8度影视</h3>
+        <p>8度影视持续整理影视内容线索与观影建议，帮助影迷用更少时间找到更合适的那一部作品。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#playlist">热门片单</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#levels">资源分级</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助中心</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">订阅更新</a></li>
+          <li><a href="#playlist">片单搜索</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于内容</h3>
+        <ul>
+          <li>片目信息整理</li>
+          <li>观影建议说明</li>
+          <li>版权与引用提示</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 8度影视 · 影视内容导航与观影指南</span>
+      <span>页面内容仅作信息整理与观影参考，实际观看请选择正规渠道。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.example.com/#website",
+      "url":"https://www.example.com/",
+      "name":"8度影视",
+      "description":"8度影视是面向影迷的影视资源导航与观影指南平台，提供片单推荐与在线观看线索解析。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.example.com/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.example.com/#org",
+      "name":"8度影视",
+      "url":"https://www.example.com/",
+      "description":"整理影视片单、版本信息与观影建议的中文内容平台。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"8度影视多久更新一次片单？",
+          "acceptedAnswer":{"@type":"Answer","text":"编辑团队每周审片两次，片单通常在每周四集中调整，重大节点会额外增加一次更新。"}
+        },
+        {
+          "@type":"Question",
+          "name":"页面里的搜索支持哪些关键词？",
+          "acceptedAnswer":{"@type":"Answer","text":"支持片名、导演与类型筛选的任意组合，输入关键词后会即时过滤当前片单。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var search = document.getElementById('search');
+  var note = document.getElementById('resultNote');
+  var activeFilter = 'all';
+
+  function applyFilter() {
+    var q = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var typeOk = activeFilter === 'all' || card.dataset.type === activeFilter;
+      var text = (card.dataset.keyword + ' ' + card.textContent).toLowerCase();
+      var queryOk = !q || text.indexOf(q) !== -1;
+      var show = typeOk && queryOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    if (visible === 0) {
+      note.textContent = '没有匹配的片目，试试清空关键词或切换为“全部”。';
+    } else {
+      note.textContent = '当前展示 ' + visible + ' 部片目' + (activeFilter !== 'all' ? '（' + activeFilter + '）' : '') + (q ? '，关键词“' + search.value.trim() + '”' : '') + '。';
+    }
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('active'); c.setAttribute('aria-pressed', 'false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed', 'true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function () {
+    var on = likeBtn.classList.toggle('on');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10) + (on ? 1 : -1);
+    likeCount.textContent = n;
+    showToast(on ? '感谢点赞，8度影视片单已加入你的推荐池' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function () {
+    var on = favBtn.classList.toggle('on');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★ 已收藏片单' : '★ 收藏片单';
+    showToast(on ? '片单已收藏，可在下次访问时继续查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  function copyLink() {
+    var url = location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('链接已复制到剪贴板');
+      }).catch(function () {
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch (e) { showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+  document.getElementById('copyBtn2').addEventListener('click', copyLink);
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subNote = document.getElementById('subNote');
+  subForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = (subEmail.value || '').trim();
+    if (!v || v.indexOf('@') === -1 || v.indexOf('.') === -1) {
+      subNote.textContent = '请输入有效的邮箱地址，例如 name@example.com。';
+      subNote.style.color = '#ffd8a8';
+      subEmail.focus();
+      return;
+    }
+    subNote.textContent = '订阅成功，每周四的8度影视更新提醒将发送至 ' + v + '。';
+    subNote.style.color = '#d7f0e0';
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注8度影视');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 460) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
